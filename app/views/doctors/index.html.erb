@@ -1,0 +1,10 @@
+<h1>List of Doctors</h1>
+
+<ul>
+  <% @doctors.each do |doctor| %> <li>
+      ID: <%= doctor.doctor_id %> | 
+      Spec: <%= doctor.specialization %> | 
+      Available: <%= doctor.availability %>
+    </li>
+  <% end %>
+</ul>

@@ -1,0 +1,26 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  # For local development, these are usually your system username/password
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  timeout: 5000
+
+development:
+  adapter: postgresql
+  encoding: unicode
+  database: my_app_test
+  username: mytestuser
+  password: mytestpassword
+  host: localhost  # Adding this forces the app to use a TCP connection
+
+test:
+  <<: *default
+  database: my_app_test
+  username: postgres  # Add this line
+  password: postres #
+
+production:
+  <<: *default
+  database: my_app_test
+  username: mytestuser  # Add this line
+  password: mytestpassword #

@@ -1,0 +1,22 @@
+<h1> Register Doctor </h1>
+
+<%= form_with model: @doctor do |form| %>
+    <div>
+      <%= form.label :name %><br>
+      <%= form.text_field :name %>     
+    </div>
+
+    <div>
+      <%= form.label :qualification %><br>
+      <%= form.text_field :qualification %>     
+    </div>
+
+    <div>
+      <%= form.label :specialization %><br>
+      <%= form.text_field :specialization %>     
+    </div>
+
+    <div>
+      <%= form.submit "Register Doctor" %>
+    </div>
+<% end %>

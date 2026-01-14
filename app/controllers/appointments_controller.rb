@@ -1,0 +1,2 @@
+class appointmentsController < ApplicationController
+end
